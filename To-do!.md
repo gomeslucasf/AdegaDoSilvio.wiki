@@ -8,7 +8,7 @@ volume (ml),  data de produção (USE LOCALDATE) e  valor.
   A informatização da adega deve oferecer as seguintes funcionalidades:
 
 - [x] Incluir uma garrafa na adega, dada a posição;
-- [ ] Incluir uma garrafa na adega, em uma posição aleatória;
+- [x] Incluir uma garrafa na adega, em uma posição aleatória;
 - [ ] Obter a quantidade de vinhos (por tipo) que estão na adega;
 - [ ] Obter a quantidade de garrafas cadastradas na adega;
 - [ ] Obter o valor agregado da adega (somatório dos vinhos);
